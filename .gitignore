@@ -1,0 +1,33 @@
+# Virtual Environment
+myvenv/
+
+# YOLO Model
+*.pt
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook Cache
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+
+# Media Files
+*.mp4
+*.avi
+*.mov
+
+# Images (optional)
+*.jpg
+*.pngmyvenv/
+myvenv/
+runs/
+datasets/
+*.pt
+*.weights
+__pycache__/
